@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243a">
+  <meta name="description" content="Digital name card for Pui Yin Melody CHOW, Medical Officer in Family Medicine.">
+  <title>Pui Yin Melody CHOW | Digital Name Card</title>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #10243a;
+      --navy-deep: #0b1a2b;
+      --gold: #c6a15a;
+      --gold-light: #e3c784;
+      --white: #ffffff;
+      --muted: #d0d9e3;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #e9edf1;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--white);
+    }
+
+    .card {
+      width: min(100%, 480px);
+      overflow: hidden;
+      border: 1px solid rgba(198, 161, 90, 0.7);
+      border-radius: 22px;
+      background: linear-gradient(155deg, var(--navy) 0%, var(--navy-deep) 100%);
+      box-shadow: 0 20px 55px rgba(11, 26, 43, 0.22);
+    }
+
+    .card-content {
+      padding: clamp(28px, 7vw, 48px);
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 28px;
+      color: var(--gold-light);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    .portrait {
+      width: fit-content;
+      max-width: 100%;
+      margin: 0 auto 28px;
+      padding: 5px;
+      border: 2px solid var(--gold);
+      border-radius: 17px;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .portrait[hidden] {
+      display: none;
+    }
+
+    .portrait img {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.8rem, 6vw, 2.35rem);
+      font-weight: 650;
+      line-height: 1.2;
+      overflow-wrap: anywhere;
+    }
+
+    .qualification {
+      margin: 10px 0 0;
+      color: var(--gold-light);
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .divider {
+      width: 56px;
+      height: 2px;
+      margin: 28px auto;
+      border: 0;
+      background: var(--gold);
+    }
+
+    .specialty {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    .appointment {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+      line-height: 1.6;
+    }
+
+    .workplace {
+      display: block;
+      margin-top: 3px;
+      color: var(--white);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .card-footer {
+      height: 7px;
+      background: linear-gradient(90deg, #9b7837, var(--gold-light), #9b7837);
+    }
+
+    @media (max-width: 400px) {
+      body {
+        padding: 14px;
+      }
+
+      .card {
+        border-radius: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card" aria-label="Digital name card">
+    <div class="card-content">
+      <p class="eyebrow">Digital Name Card</p>
+
+      <!-- Optional: remove this figure if you do not want to display a photo. -->
+      <figure class="portrait">
+        <img
+          src="profile.jpeg"
+          alt="Portrait of Pui Yin Melody CHOW"
+          onerror="this.parentElement.hidden = true"
+        >
+      </figure>
+
+      <h1>Pui Yin Melody CHOW</h1>
+      <p class="qualification">MBChB (CUHK)</p>
+
+      <hr class="divider">
+
+      <p class="specialty">Family Medicine</p>
+      <p class="appointment">
+        Medical Officer
+        <span class="workplace">UCNCHS</span>
+      </p>
+    </div>
+    <div class="card-footer" aria-hidden="true"></div>
+  </main>
+</body>
+</html>
